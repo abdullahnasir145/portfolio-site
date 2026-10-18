@@ -1,0 +1,30 @@
+{
+  "categories": [
+    { "id": "frontend", "label": "Frontend", "description": "Interfaces for the web, built from reusable components." },
+    { "id": "mobile", "label": "Mobile", "description": "Cross-platform apps for iOS and Android." },
+    { "id": "state", "label": "State & Data", "description": "Keeping data fresh, cached and predictable." },
+    { "id": "backend", "label": "Backend & Database", "description": "Services and storage my apps talk to." },
+    { "id": "auth", "label": "Authentication", "description": "Signing people in safely." },
+    { "id": "tools", "label": "Developer Tools", "description": "How I design, version and ship." }
+  ],
+  "skills": [
+    { "id": "react", "name": "React", "category": "frontend", "icon": "react", "related": ["typescript", "tailwind", "vite", "tanstack-query", "react-native"], "description": "My main tool for building web interfaces.", "projects": ["hataf-ai"] },
+    { "id": "typescript", "name": "TypeScript", "category": "frontend", "icon": "typescript", "related": ["react", "react-native", "javascript"], "description": "Typed code across web and mobile projects.", "projects": ["hataf-ai", "storezal", "guftaar"] },
+    { "id": "javascript", "name": "JavaScript", "category": "frontend", "icon": "javascript", "related": ["typescript", "react"], "description": "The foundation under everything I build." },
+    { "id": "tailwind", "name": "Tailwind CSS", "category": "frontend", "icon": "tailwindcss", "related": ["react", "vite"], "description": "Utility-first styling for responsive UI." },
+    { "id": "vite", "name": "Vite", "category": "frontend", "icon": "vite", "related": ["react", "tailwind"], "description": "Fast tooling for React web apps." },
+    { "id": "react-native", "name": "React Native", "category": "mobile", "icon": "react", "related": ["expo", "react", "zustand", "tanstack-query"], "description": "Cross-platform mobile apps from one codebase.", "projects": ["storezal", "tazakkur", "guftaar"] },
+    { "id": "expo", "name": "Expo", "category": "mobile", "icon": "expo", "related": ["react-native", "expo-eas"], "description": "The toolkit I build my mobile apps on.", "projects": ["storezal", "tazakkur", "guftaar"] },
+    { "id": "expo-eas", "name": "Expo EAS", "category": "mobile", "icon": "expo", "related": ["expo", "git"], "description": "Cloud builds and app releases.", "projects": ["storezal"] },
+    { "id": "zustand", "name": "Zustand", "category": "state", "icon": "zustand", "related": ["react-native", "tanstack-query"], "description": "Lightweight client state.", "projects": ["storezal"] },
+    { "id": "tanstack-query", "name": "TanStack Query", "category": "state", "icon": "tanstack", "related": ["rest", "zustand", "react"], "description": "Server state, caching and refetching.", "projects": ["storezal"] },
+    { "id": "rest", "name": "REST APIs", "category": "backend", "icon": "rest", "related": ["tanstack-query", "jwt"], "description": "Connecting interfaces to real services.", "projects": ["hataf-ai", "storezal"] },
+    { "id": "supabase", "name": "Supabase", "category": "backend", "icon": "supabase", "related": ["postgresql", "jwt", "google-oauth"], "description": "Auth, storage and data for mobile apps.", "projects": ["guftaar"] },
+    { "id": "postgresql", "name": "PostgreSQL", "category": "backend", "icon": "postgresql", "related": ["supabase"], "description": "Relational data behind Supabase.", "projects": ["guftaar"] },
+    { "id": "jwt", "name": "JWT", "category": "auth", "icon": "jsonwebtokens", "related": ["rest", "supabase"], "description": "Token-based authentication with APIs." },
+    { "id": "google-oauth", "name": "Google OAuth", "category": "auth", "icon": "google", "related": ["supabase", "jwt"], "description": "Sign in with Google." },
+    { "id": "git", "name": "Git", "category": "tools", "icon": "git", "related": ["github", "expo-eas"], "description": "Version control for every project." },
+    { "id": "github", "name": "GitHub", "category": "tools", "icon": "github", "related": ["git"], "description": "Collaboration and code review." },
+    { "id": "figma", "name": "Figma", "category": "tools", "icon": "figma", "related": ["tailwind", "react"], "description": "Reading designs and turning them into UI." }
+  ]
+}

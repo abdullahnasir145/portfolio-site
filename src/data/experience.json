@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cloudconda",
+    "company": "Cloudconda",
+    "role": "React / React Native Developer",
+    "start": "2026-07",
+    "end": null,
+    "highlights": [
+      "Hataf AI platform development",
+      "AI resume builder",
+      "React and React Native interfaces",
+      "REST API and AI workflow integration",
+      "Reusable component development"
+    ],
+    "projects": ["hataf-ai"]
+  },
+  {
+    "id": "xelinq",
+    "company": "Xelinq",
+    "role": "React / React Native Developer",
+    "start": "2025-08",
+    "end": "2026-06",
+    "highlights": [
+      "Storezal merchant mobile application",
+      "Guftaar EdTech application",
+      "React Native / Expo",
+      "Supabase integration",
+      "API integration and mobile application workflows"
+    ],
+    "projects": ["storezal", "guftaar"]
+  }
+]

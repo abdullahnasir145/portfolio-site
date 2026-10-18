@@ -1,0 +1,25 @@
+{
+  "name": "Abdullah Nasir",
+  "role": "React & React Native Developer",
+  "headline": "Building digital experiences that feel as good as they work.",
+  "intro": "I build thoughtful web and mobile applications with React, React Native, Expo, and TypeScript — from intuitive interfaces to production-ready products.",
+  "location": "Pakistan · Open to remote",
+  "available": true,
+  "availabilityLabel": "Open to remote & freelance work",
+  "email": "abdullahnasir.xee@gmail.com",
+  "github": "https://github.com/abdullahnasir145",
+  "linkedin": "https://www.linkedin.com/in/abdullah-nasir-xee",
+  "about": [
+    "I'm a React and React Native developer with about two years of professional experience building apps for the web and for phones.",
+    "At Cloudconda and Xelinq I've worked on AI-powered products, e-commerce and EdTech — shipping features people use every day, from an AI resume builder to a merchant app for running an online store.",
+    "I care about the details that make software feel right: components that are easy to reuse, layouts that hold up on every screen, and apps that stay quick as they grow."
+  ],
+  "focus": [
+    { "title": "Reusable components", "text": "Interfaces built from pieces that are easy to share and extend." },
+    { "title": "Responsive UI", "text": "Layouts designed for phones, tablets and large screens alike." },
+    { "title": "API integration", "text": "Connecting interfaces to REST services, AI workflows and Supabase." },
+    { "title": "Performance", "text": "Paginated content, efficient lists and lean rendering." }
+  ],
+  "contactHeadline": "Have something interesting in mind? Let's build it.",
+  "siteUrl": null
+}
