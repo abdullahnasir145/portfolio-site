@@ -1,0 +1,98 @@
+[
+  {
+    "id": "hataf-ai",
+    "slug": "hataf-ai",
+    "title": "Hataf AI",
+    "subtitle": "AI-powered career preparation",
+    "category": "AI · Web Platform",
+    "summary": "A career preparation platform with resume building, interview preparation, job simulations and AI-assisted workflows.",
+    "description": "Hataf AI helps people get ready for their next role. It brings resume building, interview preparation and job simulations together in one place, with AI-assisted workflows guiding users through each step. I work on the React and TypeScript front end, with a focus on the CV editor and dynamic document rendering.",
+    "featured": true,
+    "technologies": ["React", "TypeScript", "REST APIs", "Tailwind CSS"],
+    "responsibilities": [
+      "React and TypeScript development across the platform",
+      "Building the CV editor and dynamic document rendering",
+      "Integrating REST APIs and AI-assisted workflows",
+      "Developing reusable interface components"
+    ],
+    "highlights": ["AI resume builder", "Interview preparation", "Job simulations", "Dynamic CV rendering"],
+    "media": {
+      "cover": "/media/projects/hataf-ai/cover.webp",
+      "images": ["/media/projects/hataf-ai/dashboard.webp", "/media/projects/hataf-ai/cv-builder.webp"],
+      "videos": [{ "src": "/media/projects/hataf-ai/demo.mp4", "poster": "/media/projects/hataf-ai/demo-poster.webp", "title": "Hataf AI walkthrough" }]
+    },
+    "links": { "live": "https://hataf.ai/" }
+  },
+  {
+    "id": "storezal",
+    "slug": "storezal",
+    "title": "Storezal",
+    "subtitle": "Merchant app for a multi-tenant store platform",
+    "category": "E-commerce · Mobile",
+    "summary": "A React Native merchant app for managing products, orders, customers, analytics and store settings.",
+    "description": "Storezal is a multi-tenant e-commerce platform. I built the React Native merchant mobile application that lets store owners manage products, orders, customers, analytics and store settings from their phone.",
+    "featured": true,
+    "technologies": ["React Native", "Expo", "TypeScript", "Zustand", "TanStack Query", "REST APIs", "Expo EAS"],
+    "responsibilities": [
+      "Building the merchant mobile application in React Native",
+      "Product, order, customer, analytics and store management workflows",
+      "REST API integration with TanStack Query",
+      "State management with Zustand",
+      "Builds and releases with Expo EAS"
+    ],
+    "highlights": ["Store management", "Order workflows", "Analytics", "Multi-tenant"],
+    "media": {
+      "cover": "/media/projects/storezal/cover.webp",
+      "images": ["/media/projects/storezal/analytics.webp", "/media/projects/storezal/merchant-app.webp"],
+      "videos": [{ "src": "/media/projects/storezal/demo.mp4", "title": "Storezal merchant app demo" }]
+    },
+    "links": { "live": "https://storezal.com/" }
+  },
+  {
+    "id": "tazakkur",
+    "slug": "tazakkur",
+    "title": "Tazakkur",
+    "subtitle": "Quran, Hadith and learning on mobile",
+    "category": "Mobile · Education",
+    "summary": "A React Native and Expo app for Quran, Hadith, educational content, bookmarks and location-based features.",
+    "description": "Tazakkur is a mobile app for reading the Quran and Hadith, exploring educational content, saving bookmarks and using location-based features. Large amounts of text meant paying close attention to paginated content and list performance.",
+    "featured": true,
+    "technologies": ["React Native", "Expo", "TypeScript", "JavaScript"],
+    "responsibilities": [
+      "Building screens in React Native and Expo",
+      "Quran, Hadith and educational content experiences",
+      "Bookmarks and location-based features",
+      "Paginated content and optimized list rendering"
+    ],
+    "highlights": ["Quran & Hadith", "Bookmarks", "Location features", "Optimized lists"],
+    "media": {
+      "cover": "/media/projects/tazakkur/cover.webp",
+      "images": ["/media/projects/tazakkur/home.webp", "/media/projects/tazakkur/quran.webp"],
+      "videos": []
+    },
+    "links": { "playStore": "https://play.google.com/store/apps/details?id=com.testingone" }
+  },
+  {
+    "id": "guftaar",
+    "slug": "guftaar",
+    "title": "Guftaar",
+    "subtitle": "An EdTech learning app",
+    "category": "EdTech · Mobile",
+    "summary": "A React Native and Expo learning app with authentication, personalized content and cloud storage.",
+    "description": "Guftaar is an EdTech learning application built with React Native and Expo on top of Supabase and PostgreSQL. It covers authentication, personalized content, cloud storage and data fetching.",
+    "featured": false,
+    "technologies": ["React Native", "Expo", "Supabase", "PostgreSQL", "TypeScript"],
+    "responsibilities": [
+      "Building the app in React Native and Expo",
+      "Authentication and personalized content",
+      "Supabase and PostgreSQL integration",
+      "Cloud storage and data fetching"
+    ],
+    "media": {
+      "cover": "/media/projects/guftaar/cover.webp",
+      "images": [],
+      "videos": []
+    },
+    "links": {}
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "label": "About", "hash": "about" },
+  { "label": "Work", "hash": "work" },
+  { "label": "Skills", "hash": "skills" },
+  { "label": "Experience", "hash": "experience" },
+  { "label": "Projects", "to": "/projects" }
+]
