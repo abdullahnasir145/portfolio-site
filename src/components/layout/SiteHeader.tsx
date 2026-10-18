@@ -99,15 +99,13 @@ export function SiteHeader({ name, items }: SiteHeaderProps) {
             className="overflow-hidden md:hidden"
           >
             <nav aria-label="Mobile" className="container-page flex flex-col pb-8 pt-2">
-              {[...items, { label: "Contact", hash: "contact" }].map((item, i) => (
+              {[...items, { label: "Contact", hash: "contact" }].map((item) => (
                 <NavEntry
                   key={item.label}
                   item={item}
                   onNavigate={() => setOpen(false)}
                   className="flex items-baseline gap-4 border-b border-border py-4 font-display text-2xl font-medium"
                 />
-              )).map((el, i) => (
-                <div key={i}>{el}</div>
               ))}
             </nav>
           </motion.div>
