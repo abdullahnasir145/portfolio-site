@@ -33,6 +33,7 @@ export default function SkillNetwork({ data, activeCategory, selectedSkill, onSe
         {data.skills.map((s) => {
           const hub = layout.hubs[s.category];
           const n = layout.nodes[s.id];
+          if (!hub || !n) return null;
           return (
             <line key={`h-${s.id}`} x1={hub.x} y1={hub.y} x2={n.x} y2={n.y}
               className="stroke-border-strong transition-opacity duration-500"
@@ -43,6 +44,7 @@ export default function SkillNetwork({ data, activeCategory, selectedSkill, onSe
           const active = selectedSkill === a || selectedSkill === b;
           const A = layout.nodes[a];
           const B = layout.nodes[b];
+          if (!A || !B) return null;
           return (
             <motion.path
               key={`${a}-${b}`}
@@ -59,6 +61,7 @@ export default function SkillNetwork({ data, activeCategory, selectedSkill, onSe
         })}
         {data.categories.map((c) => {
           const hub = layout.hubs[c.id];
+          if (!hub) return null;
           const lit = !activeCategory || activeCategory === c.id;
           return (
             <g key={c.id} opacity={lit ? 1 : 0.3} className="transition-opacity duration-500">
@@ -73,6 +76,7 @@ export default function SkillNetwork({ data, activeCategory, selectedSkill, onSe
 
       {data.skills.map((s) => {
         const n = layout.nodes[s.id];
+        if (!n) return null;
         const lit = isLit(s.id, s.category);
         const isSel = s.id === selectedSkill;
         return (
