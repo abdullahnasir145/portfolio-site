@@ -18,7 +18,7 @@ function NavEntry({ item, onNavigate, className }: { item: NavItem; onNavigate?:
     );
   }
   return (
-    <Link to="/" hash={item.hash} onClick={onNavigate} className={className}>
+    <Link to="/" hash={item.hash ?? ""} onClick={onNavigate} className={className}>
       {item.label}
     </Link>
   );

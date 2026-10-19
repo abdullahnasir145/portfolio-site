@@ -14,7 +14,7 @@ export function SkillsContainer() {
 
   const skill = skills.skills.find((s) => s.id === selected);
   const activeCat = skills.categories.find((c) => c.id === (skill?.category ?? category));
-  const mobileCategory = category ?? skills.categories[0].id;
+  const mobileCategory = category ?? skills.categories[0]?.id ?? "";
 
   const chooseCategory = (id: string | null) => {
     setCategory(id);

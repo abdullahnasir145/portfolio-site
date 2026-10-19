@@ -13,7 +13,7 @@ describe("experience dates", () => {
 
 describe("project navigation", () => {
   it("wraps from the last project back to the first", () => {
-    const last = projects[projects.length - 1];
-    expect(getAdjacentProjects(last.slug).next?.slug).toBe(projects[0].slug);
+    const last = projects[projects.length - 1]!;
+    expect(getAdjacentProjects(last.slug).next?.slug).toBe(projects[0]!.slug);
   });
 });

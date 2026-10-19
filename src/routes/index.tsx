@@ -1,24 +1,32 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { HeroContainer } from "@/containers/HeroContainer";
+import { AboutContainer } from "@/containers/AboutContainer";
+import { SelectedWorkContainer } from "@/containers/SelectedWorkContainer";
+import { SkillsContainer } from "@/containers/SkillsContainer";
+import { ExperienceContainer } from "@/containers/ExperienceContainer";
+import { ContactContainer } from "@/containers/ContactContainer";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Abdullah Nasir — React & React Native Developer" },
+      { name: "description", content: "Portfolio of Abdullah Nasir, building web and mobile apps with React, React Native, Expo and TypeScript." },
+      { property: "og:title", content: "Abdullah Nasir — React & React Native Developer" },
+      { property: "og:description", content: "Web and mobile apps built with React, React Native, Expo and TypeScript." },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <HeroContainer />
+      <AboutContainer />
+      <SelectedWorkContainer />
+      <SkillsContainer />
+      <ExperienceContainer />
+      <ContactContainer />
+    </>
   );
 }

@@ -43,7 +43,7 @@ export function buildGallery(project: Project): GalleryItem[] {
   const videos: GalleryItem[] = project.media.videos.map((v, i) => ({
     kind: "video",
     src: v.src,
-    poster: v.poster,
+    ...(v.poster ? { poster: v.poster } : {}),
     title: v.title ?? `${project.title} demo ${i + 1}`,
   }));
   return [...images, ...videos];

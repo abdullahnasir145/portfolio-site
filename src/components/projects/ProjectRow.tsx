@@ -22,7 +22,7 @@ export function ProjectRow({ project, index }: ProjectRowProps) {
           <MediaImage
             src={project.media.cover}
             alt=""
-            label={project.title[0]}
+            label={project.title.charAt(0)}
             sizes="144px"
             className="aspect-[4/3] w-full transition-transform duration-500 group-hover:scale-105 [&_.eyebrow]:hidden [&_span]:text-2xl"
           />
