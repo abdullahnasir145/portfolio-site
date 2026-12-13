@@ -72,6 +72,7 @@ export interface EducationItem {
 
 export interface Profile {
   name: string;
+  alternateName?: string;
   role: string;
   headline: string;
   intro: string;

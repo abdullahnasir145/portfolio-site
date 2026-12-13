@@ -1,8 +1,9 @@
 {
   "name": "Abdullah Nasir",
-  "role": "React & React Native Developer",
+  "alternateName": "Abdullah",
+  "role": "Software Engineer",
   "headline": "Building digital experiences that feel as good as they work.",
-  "intro": "I build thoughtful web and mobile applications with React, React Native, Expo, and TypeScript — from intuitive interfaces to production-ready products.",
+  "intro": "I'm Abdullah, a software engineer building thoughtful web and mobile applications with React, React Native, Expo, and TypeScript — from intuitive interfaces to production-ready products.",
   "location": "Pakistan · Open to remote",
   "available": true,
   "availabilityLabel": "Open to remote & freelance work",
@@ -10,7 +11,7 @@
   "github": "https://github.com/abdullahnasir145",
   "linkedin": "https://www.linkedin.com/in/abdullah-nasir-xee",
   "about": [
-    "I'm a React and React Native developer with about two years of professional experience building apps for the web and for phones.",
+    "I'm Abdullah Nasir, a software engineer in Pakistan with about two years of professional experience building web and mobile applications. I specialize in React, React Native, Expo, and TypeScript.",
     "At Cloudconda and Xelinq I've worked on AI-powered products, e-commerce and EdTech — shipping features people use every day, from an AI resume builder to a merchant app for running an online store.",
     "I care about the details that make software feel right: components that are easy to reuse, layouts that hold up on every screen, and apps that stay quick as they grow."
   ],

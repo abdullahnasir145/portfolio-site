@@ -39,11 +39,11 @@ def base(label):
     return image
 
 
-image=base('WEB + MOBILE DEVELOPER')
+image=base('SOFTWARE ENGINEER')
 d=ImageDraw.Draw(image)
 d.text((56,170),'Abdullah',font=font(86,True),fill=INK)
 d.text((56,267),'Nasir.',font=font(86,True),fill=CLAY)
-d.text((60,400),'React & React Native Developer',font=font(29),fill=INK)
+d.text((60,400),'Software Engineer',font=font(32),fill=INK)
 d.text((60,454),'Thoughtful interfaces. Production-ready apps.',font=font(20),fill=MUTED)
 mark(image,844,200,240)
 image.save(OUT/'portfolio.png',optimize=True)

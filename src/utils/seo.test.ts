@@ -52,7 +52,7 @@ describe("SEO URL and crawler rules", () => {
     vi.stubEnv("PROD", true);
     vi.resetModules();
     try {
-      const { pageSeo, projectStructuredData } = await import("./seo");
+      const { homeStructuredData, pageSeo, projectStructuredData } = await import("./seo");
       const { projects } = await import("./content");
       const project = projects[0]!;
       const head = pageSeo({
@@ -76,6 +76,19 @@ describe("SEO URL and crawler rules", () => {
       const schema = JSON.parse(head.scripts[0]!.children);
       expect(schema["@graph"][0].author.name).toBe("Abdullah Nasir");
       expect(schema["@graph"][1].itemListElement).toHaveLength(3);
+      const home = homeStructuredData();
+      const person = home["@graph"].find((entity) => entity["@type"] === "Person");
+      const website = home["@graph"].find((entity) => entity["@type"] === "WebSite");
+      expect(person).toMatchObject({
+        name: "Abdullah Nasir",
+        alternateName: "Abdullah",
+        jobTitle: "Software Engineer",
+      });
+      expect(website).toMatchObject({
+        name: "Abdullah Nasir",
+        alternateName: ["Abdullah"],
+        url: "https://portfolio.example/",
+      });
       const missing = pageSeo({
         title: "Not found",
         description: "Missing",

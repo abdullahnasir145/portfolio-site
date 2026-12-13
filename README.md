@@ -59,6 +59,9 @@ npm run dev
 
 ## Search and social sharing
 
+The [20-day personal SEO plan](SEO-20-DAY-PLAN.md) covers favicon and site-name
+updates, software-engineer branding, public profiles, case studies and measurement.
+
 Page titles, descriptions, canonical URLs, Open Graph/Twitter cards, and JSON-LD
 are rendered on the server. The profile, project collection, and individual
 projects have distinct metadata. Social cards live in `public/social/`.

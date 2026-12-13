@@ -10,7 +10,7 @@ import { ContactContainer } from "@/containers/ContactContainer";
 export const Route = createFileRoute("/")({
   head: () =>
     pageSeo({
-      title: "Abdullah Nasir — React & React Native Developer",
+      title: "Abdullah Nasir — Software Engineer",
       description: siteDescription,
       path: "/",
       structuredData: homeStructuredData(),

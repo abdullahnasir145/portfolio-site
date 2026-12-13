@@ -28,7 +28,7 @@ export const siteUrl = normalizeSiteUrl(
     import.meta.env["VITE_VERCEL_PRODUCTION_URL"],
 );
 export const siteDescription =
-  "Abdullah Nasir is a React and React Native developer in Pakistan building web and mobile apps with Expo and TypeScript. Explore projects and get in touch.";
+  "Abdullah Nasir is a software engineer in Pakistan specializing in React, React Native, Expo and TypeScript. Explore his web and mobile projects.";
 const deployment = import.meta.env["VITE_VERCEL_ENV"];
 export const isIndexable =
   Boolean(siteUrl) && import.meta.env.PROD && (!deployment || deployment === "production");
@@ -61,7 +61,7 @@ export function pageSeo({
   description,
   path,
   image = "/social/portfolio.png",
-  imageAlt = "Abdullah Nasir — React & React Native Developer",
+  imageAlt = "Abdullah Nasir — Software Engineer",
   noIndex = false,
   structuredData,
 }: PageSeo) {
@@ -77,7 +77,7 @@ export function pageSeo({
         content: index ? "index, follow, max-image-preview:large" : "noindex, follow",
       },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: `${profile.name} — Developer Portfolio` },
+      { property: "og:site_name", content: profile.name },
       { property: "og:locale", content: "en_US" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
@@ -110,12 +110,14 @@ function person() {
     "@type": "Person",
     "@id": `${siteUrl}/#person`,
     name: profile.name,
+    ...(profile.alternateName ? { alternateName: profile.alternateName } : {}),
     url: absoluteUrl("/"),
     jobTitle: profile.role,
     description: profile.intro,
     email: profile.email,
     homeLocation: { "@type": "Country", name: "Pakistan" },
     knowsAbout: [
+      "Software engineering",
       "React",
       "React Native",
       "Expo",
@@ -136,7 +138,8 @@ export function homeStructuredData() {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: absoluteUrl("/"),
-        name: `${profile.name} — Developer Portfolio`,
+        name: profile.name,
+        ...(profile.alternateName ? { alternateName: [profile.alternateName] } : {}),
         inLanguage: "en",
         publisher: { "@id": `${siteUrl}/#person` },
       },

@@ -8,7 +8,7 @@ export const Route = createFileRoute("/projects/")({
     pageSeo({
       title: "React & React Native Projects — Abdullah Nasir",
       description:
-        "Explore Abdullah Nasir’s React and React Native projects: Hataf AI, Storezal, Tazakkur and Guftaar. Web, e-commerce and educational mobile apps.",
+        "Explore software engineer Abdullah Nasir’s React and React Native projects: Hataf AI, Storezal, Tazakkur and Guftaar. Web and mobile applications.",
       path: "/projects",
       image: "/social/projects.png",
       imageAlt: "Web and mobile projects by Abdullah Nasir",
