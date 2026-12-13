@@ -88,14 +88,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: siteDescription },
       { name: "robots", content: "noindex, follow" },
       { name: "theme-color", content: "#282623" },
-      ...(import.meta.env["VITE_GOOGLE_SITE_VERIFICATION"]
-        ? [
-            {
-              name: "google-site-verification",
-              content: import.meta.env["VITE_GOOGLE_SITE_VERIFICATION"],
-            },
-          ]
-        : []),
+      {
+        name: "google-site-verification",
+        content:
+          import.meta.env["VITE_GOOGLE_SITE_VERIFICATION"] ||
+          "oU0pD8QOaGMkdJIdubmwt4Qqd_gse7tp8MrEtFvAj6M",
+      },
       ...(import.meta.env["VITE_BING_SITE_VERIFICATION"]
         ? [{ name: "msvalidate.01", content: import.meta.env["VITE_BING_SITE_VERIFICATION"] }]
         : []),
