@@ -40,7 +40,9 @@ export function ProjectFeature({ project, index, reversed }: ProjectFeatureProps
           <p className="mt-4 leading-relaxed text-muted-foreground">{project.summary}</p>
           <ul className="mt-5 flex flex-wrap gap-2">
             {project.technologies.slice(0, 4).map((t) => (
-              <li key={t} className="chip">{t}</li>
+              <li key={t} className="chip">
+                {t}
+              </li>
             ))}
           </ul>
           <Link
@@ -48,7 +50,8 @@ export function ProjectFeature({ project, index, reversed }: ProjectFeatureProps
             params={{ slug: project.slug }}
             className="mt-6 inline-flex items-center gap-2 font-display text-sm font-medium text-primary"
           >
-            Read case study <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            Read case study{" "}
+            <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </Link>
         </div>
       </article>

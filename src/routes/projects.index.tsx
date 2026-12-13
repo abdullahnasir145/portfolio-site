@@ -1,16 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProjectRow } from "@/components/projects/ProjectRow";
 import { projects } from "@/utils/content";
+import { pageSeo, projectsStructuredData } from "@/utils/seo";
 
 export const Route = createFileRoute("/projects/")({
-  head: () => ({
-    meta: [
-      { title: "Projects — Abdullah Nasir" },
-      { name: "description", content: "Web and mobile projects by Abdullah Nasir, React & React Native developer." },
-      { property: "og:title", content: "Projects — Abdullah Nasir" },
-      { property: "og:description", content: "Web and mobile projects by Abdullah Nasir." },
-    ],
-  }),
+  head: () =>
+    pageSeo({
+      title: "React & React Native Projects — Abdullah Nasir",
+      description:
+        "Explore Abdullah Nasir’s React and React Native projects: Hataf AI, Storezal, Tazakkur and Guftaar. Web, e-commerce and educational mobile apps.",
+      path: "/projects",
+      image: "/social/projects.png",
+      imageAlt: "Web and mobile projects by Abdullah Nasir",
+      structuredData: projectsStructuredData(),
+    }),
   component: ProjectsPage,
 });
 

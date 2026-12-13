@@ -16,6 +16,7 @@ import { MotionConfig } from "motion/react";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { navigation, profile } from "@/utils/content";
+import { siteDescription } from "@/utils/seo";
 
 function NotFoundComponent() {
   return (
@@ -84,8 +85,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Abdullah Nasir — Developer" },
       { name: "author", content: "Abdullah Nasir" },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "description", content: siteDescription },
+      { name: "robots", content: "noindex, follow" },
+      { name: "theme-color", content: "#282623" },
+      ...(import.meta.env["VITE_GOOGLE_SITE_VERIFICATION"]
+        ? [
+            {
+              name: "google-site-verification",
+              content: import.meta.env["VITE_GOOGLE_SITE_VERIFICATION"],
+            },
+          ]
+        : []),
+      ...(import.meta.env["VITE_BING_SITE_VERIFICATION"]
+        ? [{ name: "msvalidate.01", content: import.meta.env["VITE_BING_SITE_VERIFICATION"] }]
+        : []),
     ],
     links: [
       {
@@ -94,8 +107,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&family=Poppins:ital,wght@0,500;0,600;1,500;1,600&display=swap" },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&family=Poppins:ital,wght@0,500;0,600;1,500;1,600&display=swap",
+      },
+      { rel: "icon", href: "/favicon.ico?v=2", type: "image/x-icon", sizes: "16x16 32x32 48x48" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml", sizes: "any" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png", sizes: "180x180" },
     ],
   }),
   shellComponent: RootShell,

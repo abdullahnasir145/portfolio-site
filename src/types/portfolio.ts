@@ -21,6 +21,7 @@ export interface Project {
   media: {
     cover: string | null;
     images: string[];
+    imageCaptions?: string[];
     videos: ProjectVideo[];
   };
   links: {

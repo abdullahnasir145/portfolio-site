@@ -1,0 +1,33 @@
+{
+  "hataf-ai": {
+    "page": "https://test.hataf.ai/",
+    "assets": {
+      "cover.webp": "Homepage browser capture at 1600 × 1000; scrollbar removed and framed with safe margins on a 1920 × 1200 canvas; high-quality WebP",
+      "resume-builder.png": "Original full-resolution PNG embedded in https://cdn.hataf.ai/assets/ResumeFeatureOne.svg; extracted losslessly without resizing or cropping",
+      "resume-preview.png": "Original full-resolution PNG embedded in https://cdn.hataf.ai/assets/ResumeFeatureTwo.svg; extracted losslessly without resizing or cropping",
+      "career-analytics.png": "Original full-resolution PNG embedded in https://cdn.hataf.ai/assets/SmartAnalyticsOne.svg; extracted losslessly without resizing or cropping"
+    },
+    "featureImageReference": "Published Hataf Features component: https://cdn.hataf.ai/assets/Features-Bq9baKub.js"
+  },
+  "storezal": {
+    "page": "https://storezal.com/",
+    "assets": {
+      "cover.webp": "Official platform feature section rendered at 2× resolution from downloaded website HTML and its original marketing-CYdOc7JC.css stylesheet",
+      "store-setup.webp": "Official store-setup section rendered at 2× resolution from the same downloaded website HTML and stylesheet"
+    }
+  },
+  "tazakkur": {
+    "page": "https://play.google.com/store/apps/details?id=com.quranacademy.tazakkur&hl=en",
+    "assets": {
+      "quran.webp": "Official Google Play Quran screenshot",
+      "books.webp": "Official Google Play Books screenshot",
+      "cover.webp": "Landscape composition of the official Quran and Books screenshots"
+    }
+  },
+  "guftaar": {
+    "assets": {
+      "learning.webp": "User supplied: Guftaar App/Play Store/Image 2.jpg",
+      "cover.webp": "Landscape composition using the user-supplied Play Store artwork"
+    }
+  }
+}

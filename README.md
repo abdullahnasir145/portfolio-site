@@ -56,3 +56,30 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Search and social sharing
+
+Page titles, descriptions, canonical URLs, Open Graph/Twitter cards, and JSON-LD
+are rendered on the server. The profile, project collection, and individual
+projects have distinct metadata. Social cards live in `public/social/`.
+
+On Vercel, the production origin is read from `VERCEL_PROJECT_PRODUCTION_URL`.
+To choose a custom domain, or use another host, set `VITE_SITE_URL` to the full
+HTTPS origin in the build environment and redeploy. `.env.example` lists the
+available settings. Do not use a temporary preview URL as `VITE_SITE_URL`.
+
+Local development, Vercel previews, and builds without a public origin are
+`noindex`. `/robots.txt` allows production crawlers and advertises `/sitemap.xml`;
+the sitemap lists the home page, projects index, and every project in the data.
+Until a public origin is configured, the sitemap returns 503 instead of invalid
+or placeholder URLs. The fallback for unknown pages remains `noindex`.
+
+After deployment, check the production `/robots.txt` and `/sitemap.xml`, verify
+ownership in Google Search Console and Bing Webmaster Tools, then submit the
+sitemap. Optional HTML verification tokens can be set with
+`VITE_GOOGLE_SITE_VERIFICATION` and `VITE_BING_SITE_VERIFICATION`, followed by a
+redeploy. Search engine indexing depends on those services.
+
+To regenerate the social images after changing project content, run
+`python3 scripts/generate-social-images.py` with Pillow installed. The generator
+uses the system DejaVu Sans fonts and the existing project covers.

@@ -7,6 +7,14 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
+  vite: {
+    define: {
+      "import.meta.env.VITE_VERCEL_PRODUCTION_URL": JSON.stringify(
+        process.env["VERCEL_PROJECT_PRODUCTION_URL"] ?? "",
+      ),
+      "import.meta.env.VITE_VERCEL_ENV": JSON.stringify(process.env["VERCEL_ENV"] ?? ""),
+    },
+  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
